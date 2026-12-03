@@ -1,6 +1,8 @@
+# Netlify veröffentlicht automatisch den Ordner www/ bei jedem Push auf GitHub.
 [build]
-  publish = "."
+  publish = "www"
 
+# Der Service Worker darf nie aus dem Zwischenspeicher kommen, sonst gibt es keine Updates.
 [[headers]]
   for = "/sw.js"
   [headers.values]

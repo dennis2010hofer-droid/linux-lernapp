@@ -1,0 +1,20 @@
+{
+  "name": "linux-lernapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lern-App für den Linux-Befehlstest und den Theorietest – Web-App, Android und iPhone (Capacitor)",
+  "scripts": {
+    "sync": "cap sync",
+    "android": "cap open android",
+    "ios": "cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/app": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/ios": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}
