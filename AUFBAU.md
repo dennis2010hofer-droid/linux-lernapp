@@ -52,6 +52,7 @@ www/manifest.webmanifest  Name und Symbol für „Zum Home-Bildschirm“
 
 www/daten/                Die Lerninhalte (nur Daten, keine Logik)
   themen.js               Die 9 Themen mit Merksätzen
+  kapitel.js              Lesetexte zu jedem Thema (Tab „Lernen“)
   befehle.js              Befehls-Aufgaben: Frage → Befehl (für den Befehlstest)
   theorie.js              Offene Theoriefragen mit Musterantwort
   auswahl.js              Multiple-Choice-Fragen (erste Antwort = richtig)
@@ -64,10 +65,10 @@ www/js/                   Die Logik – eine Aufgabe pro Datei
   wiederholung.js         Wann kommt eine Karte wieder dran? (Wiederholung mit wachsendem Abstand)
   pruefen.js              Prüft getippte Befehle (richtig / fast / falsch)
   navigation.js           Tabs, Unterseiten, Zurück-Taste, Symbole
-  start.js                Startseite (prüfungsreif in %, Termine, Woche, Weiterlernen)
+  start.js                Startseite (prüfungsreif in %, Termine, Woche, Weiterlernen, Weiterlesen)
   ueben.js                Tabs „Befehle“ und „Theorie“ (Modus wählen, Thema wählen)
   quiz.js                 Eine Lernrunde: Eintippen, Karteikarte, offene Frage, Multiple Choice, Auswertung
-  nachschlagen.js         Lernzettel pro Thema und Suche
+  lernen.js               Tab „Lernen“: Lesetext pro Thema, Merksätze, alle Befehle, Suche
   probetest.js            Probetest wie im echten Test
   einstellungen.js        Testtermine, Tagesziel, Fortschritt löschen
   app.js                  Startet die App
@@ -87,7 +88,7 @@ Jede Datei darf nur Dinge benutzen, die vorher geladen wurden (oder erst beim Kl
 
 ### Speicher (nur auf dem Gerät)
 
-`localStorage`-Schlüssel `linux-lernen-v1` (Fortschritt), `-tage` (Lerntage), `-einst` (Einstellungen).
+`localStorage`-Schlüssel `linux-lernen-v1` (Fortschritt), `-tage` (Lerntage), `-einst` (Einstellungen), `-gelesen` (gelesene Themen).
 Diese Namen nicht ändern, sonst ist der Fortschritt weg.
 
 ---

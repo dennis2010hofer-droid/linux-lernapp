@@ -206,3 +206,10 @@ details.frage .antwort { padding: 0 0 16px; font-size: 15px; line-height: 1.55; 
 .version { text-align: center; color: var(--mut); font-size: 13px; margin-top: 20px; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Lesetext im Tab „Lernen“ */
+.lesetext { font-size: 16px; line-height: 1.6; }
+.lesetext h2 { font-size: 20px; font-weight: 700; letter-spacing: -.01em; margin: 0 0 8px; }
+.lesetext pre { font-size: 13px; }
+.thema .haken { color: var(--ok); font-weight: 700; font-size: 17px; }
+.lesetext code { overflow-wrap: break-word; }

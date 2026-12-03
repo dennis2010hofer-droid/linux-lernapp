@@ -19,19 +19,23 @@ Inhalte stammen aus den Kursunterlagen (8 Themen mit Präsentation und Handout) 
 - Leicht lesbarer Code: deutsche Namen, kurze deutsche Kommentare, kleine Funktionen, eine Aufgabe pro Datei.
 - Kein Framework, kein Build-Schritt: reines HTML, CSS und JavaScript.
 - Antworten auf Deutsch, kurz und verständlich.
-- Lernfortschritt bleibt nur auf dem Gerät. localStorage-Schlüssel `linux-lernen-v1` (+ `-tage`, `-einst`) beibehalten.
+- Lernfortschritt bleibt nur auf dem Gerät. localStorage-Schlüssel `linux-lernen-v1` (+ `-tage`, `-einst`, `-gelesen`) beibehalten.
 - Am Ende jeder Sitzung committen und pushen.
 
 ## Ordner
 
 ```
 www/              Die App (Netlify veröffentlicht diesen Ordner)
-www/daten/        Lerninhalte: themen, befehle, theorie, auswahl
+www/daten/        Lerninhalte: themen, kapitel (Lesetexte), befehle, theorie, auswahl
 www/js/           Logik, eine Datei pro Aufgabe (siehe AUFBAU.md)
 www/css/style.css Aussehen
 android/, ios/    Capacitor 7 – nach Änderungen in www/: npx cap sync
 .github/workflows/android-apk.yml  baut die APK
 ```
+
+## Tabs
+
+Start · **Lernen** (Lesetexte pro Thema, dann Merksätze, Befehle, Musterantworten; Suche) · Befehle (Quiz) · Theorie (Quiz) · Probetest. Einstellungen über das Zahnrad.
 
 ## Design
 

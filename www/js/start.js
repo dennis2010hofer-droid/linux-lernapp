@@ -96,6 +96,7 @@ function startZeichnen() {
     </div>
 
     <button class="btn pri" id="weiter">Weiterlernen<small>20 ${test.arten[0] === "befehl" ? "Befehle" : "Fragen"}: Fehler, fällige Wiederholungen, dann neue</small></button>
+    ${naechstesUngelesen() ? `<button class="btn" id="lesen">Weiterlesen<small>Thema ${naechstesUngelesen().nr}: ${esc(naechstesUngelesen().title)}</small></button>` : ""}
     ${fehler.length ? `<button class="btn" id="fehler">Fehler wiederholen<small>${fehler.length} Karten, die noch nicht sitzen</small></button>` : ""}
     <button class="btn" id="fokus"><span class="stern">★</span> Lehrer-Fokus<small>Was laut OneNote sicher im Test kommt</small></button>
 
@@ -105,6 +106,9 @@ function startZeichnen() {
     </div>`;
 
   document.getElementById("zahnrad").onclick = einstellungenZeichnen;
+  if (naechstesUngelesen()) {
+    document.getElementById("lesen").onclick = () => { aktuellerTab = "lernen"; themaZeigen(naechstesUngelesen().id); };
+  }
   document.getElementById("weiter").onclick = () =>
     rundeStarten(naechsteKarten(karten, 20), { titel: "Weiterlernen" });
   if (fehler.length) {

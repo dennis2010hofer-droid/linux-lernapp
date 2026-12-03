@@ -3,14 +3,14 @@
 // Bei jeder Änderung an der App die Nummer bei CACHE erhöhen
 // (gleiche Nummer wie APP_VERSION in js/version.js).
 
-const CACHE = "lx-v3";
+const CACHE = "lx-v4";
 
 const DATEIEN = [
   "./", "index.html", "css/style.css", "manifest.webmanifest",
-  "daten/themen.js", "daten/befehle.js", "daten/theorie.js", "daten/auswahl.js",
+  "daten/themen.js", "daten/kapitel.js", "daten/befehle.js", "daten/theorie.js", "daten/auswahl.js",
   "js/version.js", "js/hilfen.js", "js/speicher.js", "js/karten.js", "js/wiederholung.js",
   "js/pruefen.js", "js/navigation.js", "js/start.js", "js/ueben.js", "js/quiz.js",
-  "js/nachschlagen.js", "js/probetest.js", "js/einstellungen.js", "js/app.js",
+  "js/lernen.js", "js/probetest.js", "js/einstellungen.js", "js/app.js",
   "icon-192.png", "icon-512.png", "apple-touch-icon.png"
 ];
 
