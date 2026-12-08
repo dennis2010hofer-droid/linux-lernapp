@@ -213,3 +213,31 @@ details.frage .antwort { padding: 0 0 16px; font-size: 15px; line-height: 1.55; 
 .lesetext pre { font-size: 13px; }
 .thema .haken { color: var(--ok); font-weight: 700; font-size: 17px; }
 .lesetext code { overflow-wrap: break-word; }
+
+/* ===== Liste zum Abdecken (wie die Vokabelliste im Englisch-Trainer) ===== */
+.chips { display: flex; gap: 8px; overflow-x: auto; margin: 0 -16px 10px; padding: 2px 16px 4px; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.chip { flex: none; border: 1px solid var(--line); background: var(--card); color: var(--tx); border-radius: 999px; padding: 8px 14px; font-size: 14px; cursor: pointer; white-space: nowrap; }
+.chip.on { background: var(--acc); border-color: transparent; color: var(--on); }
+.chip.on .stern { color: inherit; }
+.chip.klein { font-size: 13px; padding: 7px 12px; }
+.liste-steuer { gap: 8px; margin: 6px 0 12px; }
+.liste-steuer .seg { flex: 1; margin: 0; min-width: 0; }
+.liste-steuer .seg button { white-space: nowrap; min-width: 0; }
+.rund { width: 44px; height: 44px; flex: none; border-radius: 50%; background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow); display: grid; place-items: center; cursor: pointer; padding: 0; font-size: 18px; }
+.vliste { padding: 4px 14px; }
+.vzeile { display: grid; grid-template-columns: var(--spalten, minmax(0, 1.5fr) minmax(0, 1fr)) 24px; gap: 10px; padding: 11px 0; align-items: center; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.35; }
+.vzeile:first-child { border-top: 0; }
+.vkopf { font-size: 12px; color: var(--mut); font-weight: 600; padding: 10px 0 8px; }
+.zelle { display: block; text-align: left; background: none; border: 0; padding: 3px 5px; margin: 0 -5px; border-radius: 8px; overflow-wrap: anywhere; min-height: 26px; font: inherit; color: var(--tx); }
+button.zelle { cursor: pointer; }
+.zelle .befehl-text { font-family: var(--mono); font-size: 14px; font-weight: 600; }
+.zelle .alt { color: var(--mut); font-family: var(--mono); font-size: 13px; }
+.zelle.zu { background: var(--card2); }
+.zelle.zu span { visibility: hidden; }
+.punkt { width: 20px; height: 20px; border-radius: 50%; border: 2px solid var(--mid); display: grid; place-items: center; font-size: 11px; font-weight: 700; color: var(--card); justify-self: end; }
+.punkt.sicher { background: var(--ok); border-color: var(--ok); }
+.punkt.falsch { background: var(--bad); border-color: var(--bad); }
+.punkt.halb { background: var(--mid); }
+.knopfreihe { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.knopfreihe .btn { margin-bottom: 10px; }

@@ -103,6 +103,7 @@ function themaZeigen(id) {
 
     <div class="card"><p class="cap">Kurz gemerkt</p>${t.notes.map((n) => `<div class="merksatz">${formatieren(n)}</div>`).join("")}</div>
     <button class="btn pri" id="befehleUeben">Befehle üben<small>20 Aufgaben aus diesem Thema eintippen</small></button>
+    <button class="btn" id="befehleListe">Befehle als Liste<small>Aufgabe und Befehl nebeneinander – zudecken und aufdecken</small></button>
     <button class="btn" id="theorieUeben">Theorie üben<small>Offene Fragen und Multiple Choice</small></button>
     <div class="card"><details class="frage"><summary>Alle Befehle (${befehle.length})</summary>${befehle.map(befehlEintrag).join("")}</details></div>
     <div class="card"><p class="cap">Theoriefragen mit Musterantwort</p>${fragen.map(frageEintrag).join("")}</div>`;
@@ -115,6 +116,7 @@ function themaZeigen(id) {
   };
   document.getElementById("befehleUeben").onclick = () =>
     rundeStarten(naechsteKarten(befehle, 20), { titel: t.short, modus: "tippen" }, true);
+  document.getElementById("befehleListe").onclick = () => listeOeffnen(id, true);
   document.getElementById("theorieUeben").onclick = () =>
     rundeStarten(naechsteKarten(kartenAuswahl(["theorie", "auswahl"], id), 15), { titel: t.short }, true);
 }

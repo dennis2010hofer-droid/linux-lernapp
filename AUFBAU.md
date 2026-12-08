@@ -69,6 +69,7 @@ www/js/                   Die Logik – eine Aufgabe pro Datei
   ueben.js                Tabs „Befehle“ und „Theorie“ (Modus wählen, Thema wählen)
   quiz.js                 Eine Lernrunde: Eintippen, Karteikarte, offene Frage, Multiple Choice, Auswertung
   lernen.js               Tab „Lernen“: Lesetext pro Thema, Merksätze, alle Befehle, Suche
+  liste.js                Befehle als Liste zum Abdecken: Aufgabe | Befehl, immer 20, antippen zum Aufdecken
   probetest.js            Probetest wie im echten Test
   einstellungen.js        Testtermine, Tagesziel, Fortschritt löschen
   app.js                  Startet die App
@@ -88,7 +89,7 @@ Jede Datei darf nur Dinge benutzen, die vorher geladen wurden (oder erst beim Kl
 
 ### Speicher (nur auf dem Gerät)
 
-`localStorage`-Schlüssel `linux-lernen-v1` (Fortschritt), `-tage` (Lerntage), `-einst` (Einstellungen), `-gelesen` (gelesene Themen).
+`localStorage`-Schlüssel `linux-lernen-v1` (Fortschritt), `-tage` (Lerntage), `-einst` (Einstellungen, auch `listeZu` und `listeTausch` der Liste), `-gelesen` (gelesene Themen).
 Diese Namen nicht ändern, sonst ist der Fortschritt weg.
 
 ---

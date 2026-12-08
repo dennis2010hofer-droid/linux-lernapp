@@ -5,5 +5,5 @@
 // Gleichzeitig in sw.js die Zahl bei CACHE (lx-v…) auf dieselbe Nummer setzen,
 // damit der Offline-Speicher die neuen Dateien lädt.
 
-const APP_VERSION = "4";
-const APP_STAND = "3.12.2026";
+const APP_VERSION = "5";
+const APP_STAND = "8.12.2026";

@@ -35,7 +35,7 @@ android/, ios/    Capacitor 7 – nach Änderungen in www/: npx cap sync
 
 ## Tabs
 
-Start · **Lernen** (Lesetexte pro Thema, dann Merksätze, Befehle, Musterantworten; Suche) · Befehle (Quiz) · Theorie (Quiz) · Probetest. Einstellungen über das Zahnrad.
+Start · **Lernen** (Lesetexte pro Thema, dann Merksätze, Befehle, Musterantworten; Suche) · Befehle (Quiz + **Liste zum Abdecken**, `js/liste.js`) · Theorie (Quiz) · Probetest. Einstellungen über das Zahnrad.
 
 ## Design
 

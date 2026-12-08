@@ -43,6 +43,7 @@ function uebenZeichnen(tab) {
     <div class="seg">${u.modi.map(([wert, text]) => `<button data-modus="${wert}" class="${modus === wert ? "on" : ""}">${text}</button>`).join("")}</div>
     <div class="card"><label class="tgl"><span><span class="stern">★</span> Nur Lehrer-Fokus</span><input type="checkbox" id="nurFokus" ${nurFokus ? "checked" : ""}></label></div>
     <button class="btn pri" id="alle" ${alle.length ? "" : "disabled"}>Alle Themen üben<small>20 Karten – zuerst Fehler und fällige Wiederholungen</small></button>
+    ${tab === "befehle" ? `<button class="btn" id="liste">Liste zum Abdecken<small>Aufgabe und Befehl nebeneinander, immer 20 – eine Seite zudecken und antippen</small></button>` : ""}
     <div class="card">${themenListe}</div>`;
 
   app.querySelectorAll("[data-modus]").forEach((k) => (k.onclick = () => {
@@ -57,6 +58,8 @@ function uebenZeichnen(tab) {
   };
   document.getElementById("alle").onclick = () =>
     rundeStarten(naechsteKarten(alle, 20), { titel: u.titel, modus });
+  const listeKnopf = document.getElementById("liste");
+  if (listeKnopf) listeKnopf.onclick = () => listeOeffnen();
   app.querySelectorAll("[data-thema]").forEach((k) => (k.onclick = () =>
     rundeStarten(naechsteKarten(kartenAuswahl(arten, k.dataset.thema, nurFokus), 20), { titel: themaVon(k.dataset.thema).short, modus })));
 }

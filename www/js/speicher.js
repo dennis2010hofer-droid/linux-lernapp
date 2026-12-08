@@ -36,7 +36,9 @@ const einstellungen = Object.assign({
   tagesziel: 40,
   befehleModus: "tippen",
   theorieModus: "karte",
-  nurFokus: false
+  nurFokus: false,
+  listeZu: "keine",      // Liste: "keine", "befehl" oder "aufgabe" zugedeckt
+  listeTausch: false     // Liste: Spalten getauscht (Befehl links)
 }, laden(SPEICHER + "-einst", {}));
 
 // Übernahme aus der ersten Version der App (anderer Schlüssel, andere Feldnamen)
